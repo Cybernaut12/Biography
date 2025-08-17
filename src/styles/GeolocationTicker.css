@@ -1,0 +1,26 @@
+.ticker {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.ticker-content {
+  display: inline-block;
+  padding-left: 100%; /* Start from right */
+  animation: ticker-scroll 45s linear infinite;
+}
+
+.ticker-content span {
+  display: inline-block;
+  margin-right: 50px; /* spacing between repeats */
+  font-weight: 500;
+}
+
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

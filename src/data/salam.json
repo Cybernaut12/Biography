@@ -1,0 +1,469 @@
+ {
+  "id": "114",
+  "fullName": "Mohammad Abdus Salam",
+  "gender": "male",
+  "birth": {
+    "date": "1926-01-29",
+    "city": "Jhang Maghiana",
+    "country": "British India (now Pakistan)"
+  },
+  "timeline": [
+    {
+      "year": "1926",
+      "title": "Born in Jhang",
+      "description": "Mohammad Abdus Salam was born on January 29, 1926, in Jhang, Punjab, British India (now Pakistan).",
+      "icon": "star",
+      "category": "Life Event"
+    },
+    {
+      "year": "1946",
+      "title": "Government College Lahore",
+      "description": "Completed his Bachelor's degree at Government College University, Lahore, with highest honors.",
+      "icon": "book",
+      "category": "Education"
+    },
+    {
+      "year": "1949",
+      "title": "Cambridge BA Degree",
+      "description": "Graduated from St. John's College, Cambridge, with BA in Mathematics and Physics as Senior Wrangler.",
+      "icon": "mortarboard",
+      "category": "Education"
+    },
+    {
+      "year": "1952",
+      "title": "Completed PhD",
+      "description": "Earned his PhD in theoretical physics from Cambridge University under Nicholas Kemmer.",
+      "icon": "mortarboard",
+      "category": "Education"
+    },
+    {
+      "year": "1954",
+      "title": "Returned to Cambridge",
+      "description": "Returned to Cambridge University as a lecturer after a brief period teaching in Pakistan.",
+      "icon": "book",
+      "category": "Academic"
+    },
+    {
+      "year": "1957",
+      "title": "Professor at Imperial College",
+      "description": "Became the youngest person ever appointed as a professor at Imperial College London at age 31.",
+      "icon": "mortarboard",
+      "category": "Academic"
+    },
+    {
+      "year": "1964",
+      "title": "Founded ICTP",
+      "description": "Established the International Centre for Theoretical Physics in Trieste, Italy, to promote science in developing countries.",
+      "icon": "building",
+      "category": "Leadership"
+    },
+    {
+      "year": "1974",
+      "title": "Knighted by Queen Elizabeth II",
+      "description": "Received knighthood for his services to science, becoming Sir Abdus Salam.",
+      "icon": "award",
+      "category": "Recognition"
+    },
+    {
+      "year": "1979",
+      "title": "Nobel Prize in Physics",
+      "description": "Awarded the Nobel Prize in Physics jointly with Sheldon Glashow and Steven Weinberg for electroweak unification theory.",
+      "icon": "trophy",
+      "category": "Recognition"
+    },
+    {
+      "year": "1996",
+      "title": "Passed Away",
+      "description": "Dr. Salam passed away on November 21, 1996, in Oxford, England, leaving behind an extraordinary scientific legacy.",
+      "icon": "heart",
+      "category": "Life Event"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Nobel Prize in Physics",
+      "year": "1979",
+      "organization": "Royal Swedish Academy of Sciences",
+      "description": "For contributions to the theory of the unified weak and electromagnetic interaction between elementary particles",
+      "icon": "trophy",
+      "category": "International Recognition"
+    },
+    {
+      "title": "Atoms for Peace Award",
+      "year": "1968",
+      "organization": "Atoms for Peace Foundation",
+      "description": "For his contributions to theoretical physics and efforts to promote peaceful uses of atomic energy",
+      "icon": "award",
+      "category": "Scientific Excellence"
+    },
+    {
+      "title": "Hughes Medal",
+      "year": "1964",
+      "organization": "Royal Society of London",
+      "description": "For his distinguished contributions to the theory of elementary particles",
+      "icon": "medal",
+      "category": "Scientific Excellence"
+    },
+    {
+      "title": "Adams Prize",
+      "year": "1958",
+      "organization": "University of Cambridge",
+      "description": "For his essay on elementary particle theory",
+      "icon": "star",
+      "category": "Academic Achievement"
+    },
+    {
+      "title": "Pride of Performance",
+      "year": "1959",
+      "organization": "Government of Pakistan",
+      "description": "Pakistan's highest civilian award for his contributions to science",
+      "icon": "flag",
+      "category": "National Honor"
+    },
+    {
+      "title": "Nishan-e-Imtiaz",
+      "year": "1979",
+      "organization": "Government of Pakistan",
+      "description": "Pakistan's highest honor, awarded after winning the Nobel Prize",
+      "icon": "gem",
+      "category": "National Honor"
+    }
+  ],
+  "honors": [
+  {
+    "title": "First Pakistani and Muslim Nobel laureate in science",
+    "category": "Recognition",
+    "description": "Honored as the first Muslim and Pakistani to receive a Nobel Prize in science"
+  },
+  {
+    "title": "Pioneered electroweak unification theory",
+    "year": "1968",
+    "category": "Scientific Contribution",
+    "description": "Key theoretical advancement merging electromagnetic and weak forces"
+  },
+  {
+    "title": "Founded International Centre for Theoretical Physics (ICTP)",
+    "category": "Institution Building",
+    "description": "Established ICTP in Trieste to foster research in theoretical physics"
+  },
+  {
+    "title": "Established the International Basic Sciences Programme (IBSP)",
+    "category": "Science Policy",
+    "description": "Created a global program to strengthen basic science education and research"
+  },
+  {
+    "title": "Contributed to the development of the Standard Model of particle physics",
+    "category": "Scientific Contribution",
+    "description": "Integral to the formulation of the Standard Model describing fundamental particles"
+  },
+  {
+    "title": "Promoted science education in developing countries",
+    "category": "Science Advocacy",
+    "description": "Worked to uplift scientific capacity and education in the Global South"
+  },
+  {
+    "title": "Advocated for the role of science in development and peace",
+    "category": "Science & Society",
+    "description": "Emphasized science as a tool for global harmony and progress"
+  },
+  {
+    "title": "Served as Chief Scientific Advisor to the President of Pakistan",
+    "year": "1961-1974",
+    "category": "Government Service",
+    "description": "Advised national policy and development in science and technology"
+  },
+  {
+    "title": "Played a key role in establishing ICTP",
+    "category": "Institution Building",
+    "description": "Helped lay the foundations and vision for ICTP's global mission"
+  },
+  {
+    "title": "Contributed to the establishment of the Abdus Salam International Centre for Theoretical Physics (AS-ICTP)",
+    "category": "Institution Building",
+    "description": "Center later named in his honor for his role in founding it"
+  },
+  {
+    "title": "Promoted scientific collaboration between developed and developing countries",
+    "category": "Science Diplomacy",
+    "description": "Encouraged North-South partnerships in scientific research"
+  },
+  {
+    "title": "Advocated for the integration of science and spirituality",
+    "category": "Philosophy",
+    "description": "Believed in the harmony between religious faith and scientific discovery"
+  },
+  {
+    "title": "Contributed to the development of the Salam-Weinberg model of electroweak interactions",
+    "category": "Theoretical Physics",
+    "description": "Formulated part of the electroweak theory alongside Weinberg and Glashow"
+  },
+  {
+    "title": "Pioneered the concept of gauge symmetry in particle physics",
+    "category": "Theoretical Physics",
+    "description": "Advanced the mathematical framework behind fundamental interactions"
+  },
+  {
+    "title": "Contributed to the understanding of neutrino interactions",
+    "category": "Particle Physics",
+    "description": "Studied neutrino behavior, influencing models in weak interactions"
+  },
+  {
+    "title": "Promoted the importance of theoretical physics in understanding fundamental forces",
+    "category": "Scientific Philosophy",
+    "description": "Advocated for deep theoretical inquiry into nature's basic laws"
+  },
+  {
+    "title": "Advocated for the role of science in addressing global challenges",
+    "category": "Science & Society",
+    "description": "Saw science as a means to solve environmental and humanitarian issues"
+  }
+],
+    "quotes": [
+    "Scientific thought and its creation is the common and shared heritage of mankind.",
+    "The Holy Quran enjoins us to reflect on the verities of Allah's created laws of nature.",
+    "Soon we must all choose between the world of technology and the world of nature.",
+    "In physics, you don't have to go around making trouble for yourself. Nature does it for you.",
+    "The creation of physics is the shared heritage of all mankind. East and West, North and South have equally participated in it.",
+    "I devoted my life to fundamental research in theoretical physics because I believe that is where I could make the greatest contribution."
+  ],
+  "works": [
+    {
+      "title": "Electroweak Unification Theory",
+      "type": "Research Paper",
+      "year": "1968",
+      "journal": "Physical Review",
+      "description": "Groundbreaking work on the unification of electromagnetic and weak nuclear forces, leading to the Nobel Prize.",
+      "collaborators": ["Steven Weinberg", "Sheldon Glashow"],
+      "category": "Particle Physics",
+      "downloadLink": "#",
+      "viewLink": "#"
+    },
+    {
+      "title": "Gauge Unification of Fundamental Forces",
+      "type": "Book",
+      "year": "1980",
+      "journal": "Cambridge University Press",
+      "description": "Comprehensive treatment of gauge theories and their role in unifying fundamental forces.",
+      "collaborators": [],
+      "category": "Book",
+      "downloadLink": "#",
+      "viewLink": "#"
+    },
+    {
+      "title": "Parity Violation in Weak Interactions",
+      "type": "Research Paper",
+      "year": "1957",
+      "journal": "Physical Review Letters",
+      "description": "Early work on parity violation in weak nuclear interactions, contributing to our understanding of fundamental symmetries.",
+      "collaborators": ["T.D. Lee"],
+      "category": "Particle Physics",
+      "downloadLink": "#",
+      "viewLink": "#"
+    },
+    {
+      "title": "Renormalization of Gauge Theories",
+      "type": "Research Paper",
+      "year": "1971",
+      "journal": "Nuclear Physics B",
+      "description": "Important contributions to the renormalization of non-Abelian gauge theories.",
+      "collaborators": ["John Ward"],
+      "category": "Theoretical Physics",
+      "downloadLink": "#",
+      "viewLink": "#"
+    },
+    {
+      "title": "Ideals and Realities: Selected Essays",
+      "type": "Book",
+      "year": "1987",
+      "journal": "World Scientific",
+      "description": "Collection of essays on science, religion, and the development of science in the Third World.",
+      "collaborators": [],
+      "category": "Book",
+      "downloadLink": "#",
+      "viewLink": "#"
+    },
+    {
+      "title": "Supersymmetry and Supergravity",
+      "type": "Research Paper",
+      "year": "1974",
+      "journal": "Physics Letters B",
+      "description": "Early contributions to supersymmetry theory and its applications to particle physics.",
+      "collaborators": ["Julius Wess"],
+      "category": "Theoretical Physics",
+      "downloadLink": "#",
+      "viewLink": "#"
+    }
+  ],
+  "death": {
+    "date": "1996-11-21",
+    "city": "Oxford",
+    "country": "United Kingdom"
+  },
+  "familyBackground": {
+    "father": "Chaudhry Muhammad Hussain (education officer)",
+    "mother": "Hajirah Hussain",
+    "religion": "Ahmadiyya Muslim",
+    "community": "Punjabi Rajput heritage"
+  },
+  "education": [
+    {
+      "institution": "Government College University, Lahore",
+      "degree": "M.A. Mathematics",
+      "year": "1946"
+    },
+    {
+      "institution": "St John's College, Cambridge",
+      "degree": "B.A. (Double First) in Mathematics & Physics",
+      "year": "1949"
+    },
+    {
+      "institution": "University of Cambridge (Cavendish Lab)",
+      "degree": "Ph.D. Theoretical Physics",
+      "year": "1951",
+      "thesis": "Developments in quantum theory of fields",
+      "awards": ["Smith's Prize (1950)", "Adams Prize (1956)"]
+    }
+  ],
+  "biography":{
+  "Education": "Dr. Abdus Salam was born on January 29, 1926, in Jhang, a small town in the Punjab province of Pakistan. The youngest of eight children, his father encouraged his education despite their modest means. He showed exceptional academic promise from an early age, earning scholarships to study at Government College University of Lahore, where he completed his bachelor's (1944) and master's degrees (1946). His brilliance earned him a state scholarship to study abroad, leading him to St. John's College, Cambridge. There, he earned bachelor's degrees (with \"Double First-Class Honours\") in both mathematics and physics (1949) before pursuing his Ph.D. in theoretical physics (1951). Even before completing his doctorate, Salam made significant contributions to quantum electrodynamics, earning the prestigious Smith's Prize (1950) for his pre-doctoral work.",
+  
+  "Return to Pakistan": "After completing his education, Salam faced a difficult decision—to continue his research abroad or return to Pakistan to develop physics in his homeland. He chose to return in 1951, becoming head of the Mathematics Department at both Government College University and the University of Punjab. However, he faced three major challenges: Institutional Barriers: No research infrastructure and limited access to scientific journals, isolating him from the global physics community. Religious Persecution: As a devout Ahmadi Muslim, he faced increasing discrimination after Pakistan declared Ahmadis 'non-Muslim' in 1974. Safety Concerns: Escalating anti-Ahmadi riots in 1953 forced him and his family to flee to England. Despite exile, he served Pakistan as Science Advisor to the President (1961-1974) and helped establish the Space and Upper Atmosphere Research Commission (SUPARCO).",
+  
+  "Scientific Career and Achievements": "Returning to England, Salam worked briefly at St. John's College before joining Imperial College London (1957), where he established the Theoretical Physics Group and remained for most of his career. His most significant achievement was the electroweak unification theory (with John Ward, later expanded by Steven Weinberg), which predicted: Weak neutral currents (confirmed experimentally in 1973). Existence of the Higgs boson (discovered in 2012). This work earned him the 1979 Nobel Prize in Physics, shared with Weinberg and Sheldon Glashow. Salam also contributed to Grand Unified Theories (GUTs) and supersymmetry. He mentored future Nobel laureates like Mohammad Abdus Salam.",
+  
+  "Contributions to Global Science": "Beyond theory, Salam revolutionized scientific access: Founded ICTP (1964): The International Centre for Theoretical Physics in Trieste, Italy, became a hub for 1,000+ scientists annually from developing nations. Its 'Associates Program' let researchers work abroad temporarily without permanent migration. Fought for Open Access: Partnered with UNESCO to provide free journals to underfunded institutions. Nobel Prize Donation: Gave his entire prize money to fund scholarships for physicists from Africa, Asia, and Latin America.",
+  
+  "Faith and Legacy": "Despite being Pakistan's first Nobel laureate, Salam was erased from textbooks and denied official honors due to his Ahmadi faith. Yet, he proudly cited the Quran: 'The creation of physical laws is a manifestation of Divine Mercy.' — Nobel Banquet Speech, 1979. He passed away on November 21, 1996, but his legacy endures through: Posthumous Recognition: Pakistan issued a stamp in his honor (2021); ICTP renamed a wing after him. Influence: Inspired generations of scientists, including Pakistan's only other Nobel laureate, Malala Yousafzai."
+}
+,
+  "academicCareer": [
+    {
+      "position": "Professor of Mathematics",
+      "institution": "Government College University, Lahore",
+      "years": "1951-1954"
+    },
+    {
+      "position": "Chair, Department of Mathematics",
+      "institution": "University of the Punjab, Lahore",
+      "year": "1952"
+    },
+    {
+      "position": "Lecturer in Mathematics",
+      "institution": "St John's College, Cambridge",
+      "year": "1954"
+    },
+    {
+      "position": "Professor of Theoretical Physics",
+      "institution": "Imperial College London",
+      "year": "1957-1996"
+    },
+    {
+      "position": "Founding Director",
+      "institution": "International Centre for Theoretical Physics, Trieste",
+      "year": "1964–1996"
+    },
+    {
+      "position": "Chief Scientific Advisor",
+      "institution": "President of Pakistan",
+      "years": "1961–1974"
+    }
+  ],
+  "achievements": [
+    "At age 14, topped Punjab University entrance exams — received town celebration",
+    "First Pakistani & Muslim Nobel Prize laureate in science" ,
+    "Pioneered electroweak unification (1968), predicting W & Z bosons",
+    "Founded ICTP and EBASI to support scientists from developing countries",
+    "Received Smith’s Prize (1950), Adams Prize (1956), Copley Medal (1990)" 
+  ],
+  "nobelPrize": {
+    "year": 1979,
+    "category": "Physics",
+    "sharedWith": ["Sheldon Glashow", "Steven Weinberg"],
+    "motivation": "for their contributions to the theory of the unified weak and electromagnetic interaction between elementary particles, including the prediction of the weak neutral current",
+    "share": "1/3",
+    "awardedOn": "1979-10-15",
+    "affiliations": [
+      "International Centre for Theoretical Physics, Trieste",
+      "Imperial College London"
+    ]
+  },
+  "aboutWebsite": {
+    "purpose": "This website serves as a comprehensive digital archive and biography of Dr. Abdus Salam's remarkable career as a theoretical physicist, Nobel Prize winner, and advocate for science in developing countries.",
+    "mission": [
+      "Showcase the extraordinary achievements of Pakistan's first Nobel Prize winner",
+      "Provide an accessible timeline of career milestones and scientific breakthroughs",
+      "Highlight published works and groundbreaking research in theoretical physics",
+      "Inspire future generations of physicists and scientists",
+      "Preserve the legacy of electroweak unification theory and its impact"
+    ],
+    "technologies": [
+      {
+        "name": "React",
+        "description": "Modern JavaScript library for building user interfaces"
+      },
+      {
+        "name": "JavaScript",
+        "description": "Dynamic programming language for interactive web applications"
+      },
+      {
+        "name": "Bootstrap",
+        "description": "Popular CSS framework for responsive web design"
+      },
+      {
+        "name": "React Router",
+        "description": "Declarative routing for React applications"
+      },
+      {
+        "name": "Bootstrap Icons",
+        "description": "Official icon library for Bootstrap"
+      },
+      {
+        "name": "Vite",
+        "description": "Next-generation frontend build tool"
+      }
+    ],
+    "features": [
+      {
+        "icon": "globe",
+        "title": "Fully Responsive Design",
+        "description": "Optimized for all devices from mobile phones to desktop computers"
+      },
+      {
+        "icon": "code-slash",
+        "title": "Modern Development Stack",
+        "description": "Built with cutting-edge web technologies and best practices"
+      },
+      {
+        "icon": "heart",
+        "title": "User-Centric Experience",
+        "description": "Intuitive navigation and engaging interactions throughout"
+      },
+      {
+        "icon": "people",
+        "title": "Accessibility First",
+        "description": "Designed to be inclusive and accessible to all users"
+      }
+    ]
+  },
+  "personalLife": {
+    "marriages": [
+      {
+        "spouse": "Louise Johnson (second marriage)",
+        "year": "1968"
+      }
+    ],
+    "children": 6,
+    "faith": "Devout Ahmadi Muslim — integrated spirituality with science"
+  },
+  "legacy": [
+    "Blue plaque in Putney, London commemorates his lifelong residence" ,
+    "Abdus Salam Library at Imperial College named in his honor" ,
+    "All Nobel Prize money donated to scholarships for scientists in developing nations"
+  ],
+  "links": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+    "nobelPrize": "https://www.nobelprize.org/prizes/physics/1979/salam/facts/",
+    "britannica": "https://www.britannica.com/biography/Abdus-Salam"
+  },
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Abdus_Salam_1987.jpg/330px-Abdus_Salam_1987.jpg"
+}
